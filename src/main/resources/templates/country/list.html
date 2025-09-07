@@ -16,6 +16,12 @@
             <td th:text="${data.code}"></td>
             <td th:text="${data.name}"></td>
             <td th:text="${data.population}"></td>
+            <td>
+                <!-- 詳細へのリンク -->
+                <a th:href="@{/country/detail/{code}(code=${data.code})}">詳細</a>
+                <!-- 削除へのリンク -->
+                <a th:href="@{/country/delete(code=${data.code})}">削除</a>
+            </td>                
         </tr>
     </table>
 </body>
